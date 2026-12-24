@@ -1,6 +1,8 @@
 # Dependencies & build output
 node_modules/
 dist/
+release/
+build/
 com.agrasandhani/ios/build/
 com.agrasandhani/android/**/build/
 DerivedData/
